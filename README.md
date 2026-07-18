@@ -1,0 +1,4 @@
+This is a proof-of-concept Windows Native application for SetupExecute (though it will probably also work with BootExecute and BootExecuteNoPnpSync). It reads a random line from Witkacy’s last drama, "The Shoemakers" (Szewcy), and displays it during the boot sequence using NtDisplayString (you only need to change a single line of code to use NtDrawText instead).
+THE CODE IS TERRIBLE. DO NOT READ IT, YOUR EYES WILL BLEED.
+It reads the file from C:\Users\ghasdhc\Desktop\szewcy.txt. Yes, this path is hardcoded, so you will have to change it yourself. However, you are absolutely not allowed to use anything other than Witkacy's work - doing so will bring the wrath of the gods down upon you.
+The file cannot be smaller than 2 KB, otherwise it will cause an underflow (which perfectly demonstrates how terrible this code is).
