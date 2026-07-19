@@ -93,7 +93,7 @@ NTSTATUS NTAPI NtProcessStartup(PPEB PEB) {
 
 	UINT i = random;
 	for (;i < oryginalFileSize - 1000 && ((char*)mem)[i] != '\n';i++); //i is a last char
-	i-=2; //just because
+	i-=1; //just because
 	//i is last char
 	
 	
@@ -122,8 +122,9 @@ NTSTATUS NTAPI NtProcessStartup(PPEB PEB) {
 
 	LARGE_INTEGER delay;
 	delay.QuadPart = -(50 * 1000000);
-
-	NtDisplayString(&line);
+	
+	//NtDisplayString(&line);
+	NtDrawText(&line);
 	NtDelayExecution(FALSE, &delay);
 	NtTerminateProcess(hProc, 0);
 }
